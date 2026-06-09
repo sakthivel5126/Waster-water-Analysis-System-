@@ -4,10 +4,15 @@ This project develops a system for predicting wastewater quality and recommendin
 Key Features:
 
 Data Preprocessing & Feature Engineering: Handles raw wastewater data, imputes missing values, and creates relevant features like Water Quality Index (WQI).
+
 WQI Calculation & Classification: Implements a comprehensive Water Quality Index to categorize water samples.
+
 Machine Learning Models: Employs Random Forest and Decision Tree classifiers for accurate water quality prediction.
+
 Treatment Process Recommendation: Provides dynamic, step-by-step treatment suggestions and sector-specific usage recommendations based on predicted water quality and pollutant levels.
+
 Visualizations: Includes several visualizations to compare pollutant levels against safe limits, and illustrate treatment steps and domain usage for different water quality classes.
+
 Technologies Used: Python, Pandas, Scikit-learn, Matplotlib, Seaborn.
 
 <img width="998" height="726" alt="image" src="https://github.com/user-attachments/assets/73b9ef9d-6bd3-4f5f-8e98-e974bde0aad9" />
