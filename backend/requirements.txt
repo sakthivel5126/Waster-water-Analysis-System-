@@ -1,0 +1,12 @@
+fastapi==0.168.4
+uvicorn==0.54.0
+pydantic==2.14.4
+sqlalchemy==2.1.10
+python-multipart==0.0.33
+python-dotenv==1.2.4
+reportlab==5.2.0
+httpx==0.29.0
+joblib==1.5.3
+numpy==2.5.1
+pandas==3.0.5
+scikit-learn==1.9.0

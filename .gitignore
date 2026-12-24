@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+
+# Environment & Local Databases
+.env
+.env.local
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+data/*.db
+backend/data/*.db
+backend/data/
+*.log
+
+# Temporary uploads / OS
+tmp/
+.DS_Store
+Thumbs.db
+test-results/
+playwright-report/
+
+# Local generated research outputs (regenerate using setup.bat)
+/data/processed/
+/data/templates/
+/ml/artifacts/
+/screenshots/
